@@ -14,4 +14,4 @@ Jardel Batista Gonçalves
 Nosso site tem como objetivo ser uma livraria virtual, onde o usuário, sem sair de casa, consegue ver livros que deseja comprar.
 
 # Link do Vercel
-livraria-café-com-versos.vercel.app
+https://livraria-cafe-com-versos-3o3hpkmq0-isteffany.vercel.app
